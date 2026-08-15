@@ -1,9 +1,0 @@
-=== RAPIDAPI_PROXY_SECRET (Variable 1) ===
-x7Kp9mQ2vR8sL5nZ4
-
-=== API_KEYS (Variable 2) — copy this whole line ===
-{"wcf_bb9210f01cf9066e": {"tier": "free", "per_minute": 10, "per_month": 50}, "wcf_3ff8bf662940d799": {"tier": "pro", "per_minute": 60, "per_month": 5000}}
-
-Your keys:
-- wcf_bb9210f01cf9066e  -> free tier (10/min, 50/month)
-- wcf_3ff8bf662940d799  -> pro tier (60/min, 5000/month)
